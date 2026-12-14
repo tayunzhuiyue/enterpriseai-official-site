@@ -491,7 +491,15 @@ export default function App() {
       <main id="home">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero__image" aria-hidden="true">
-            <img src={assetUrl('assets/factory-hero.jpg')} alt="" />
+            <picture>
+              <source
+                media="(max-width: 800px)"
+                type="image/webp"
+                srcSet={assetUrl('assets/factory-hero-mobile.webp')}
+              />
+              <source type="image/webp" srcSet={assetUrl('assets/factory-hero.webp')} />
+              <img src={assetUrl('assets/factory-hero.jpg')} alt="" fetchpriority="high" />
+            </picture>
             <div className="hero__veil" />
           </div>
           <div className="hero__mesh" aria-hidden="true">
@@ -730,14 +738,17 @@ export default function App() {
                 rel="noopener"
                 aria-label="在新标签页查看完整架构原图"
               >
-                <img
-                  src={assetUrl('assets/enterpriseai-architecture.png')}
-                  width="1440"
-                  height="1000"
-                  loading="lazy"
-                  decoding="async"
-                  alt="EnterpriseAI 阶梯式架构图。从下到上依次是 01 私有化基础设施、02 明鉴模型安全网关、03 企业知识底座、04 能力供给层和 05 智能体中心。右侧的 06 统一治理贯穿各层，底部标明能力出口、模型入口和知识访问三条治理边界。"
-                />
+                <picture>
+                  <source type="image/webp" srcSet={assetUrl('assets/enterpriseai-architecture.webp')} />
+                  <img
+                    src={assetUrl('assets/enterpriseai-architecture.png')}
+                    width="1440"
+                    height="1000"
+                    loading="lazy"
+                    decoding="async"
+                    alt="EnterpriseAI 阶梯式架构图。从下到上依次是 01 私有化基础设施、02 明鉴模型安全网关、03 企业知识底座、04 能力供给层和 05 智能体中心。右侧的 06 统一治理贯穿各层，底部标明能力出口、模型入口和知识访问三条治理边界。"
+                  />
+                </picture>
               </a>
               <a className="architecture__deployment" href="#security">
                 查看部署与运维详情 <ArrowRight size={15} aria-hidden="true" />
