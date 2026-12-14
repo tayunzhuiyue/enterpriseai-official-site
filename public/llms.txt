@@ -1,0 +1,11 @@
+# EnterpriseAI 爱助手
+
+> 杭州爱助手信息技术有限公司提供企业级 AI 智能体与治理平台，支持私有化部署、企业自主构建智能体与制造业场景定制。
+
+## 产品与交付
+
+- [产品能力](https://www.enterpriseai.com.cn/#capabilities)：企业知识底座、智能体中心（含 OrbWork）、MCP 网关与 Skill 中心、明鉴模型安全网关、全栈统一治理。
+- [行业场景](https://www.enterpriseai.com.cn/#industries)：主机厂需求解析、AOI 品质数据分析、售前售后知识问答、供应与发货计划。
+- [客户案例](https://www.enterpriseai.com.cn/#cases)：杭叉售前售后智能助手、继峰系统问数、思瑞奕 AOI 品质数据、浙江黎明喷嘴事业部智能体。
+- [安全部署](https://www.enterpriseai.com.cn/#security)：支持一体机、专有云或 VPC、离线部署及信创适配。
+- [联系商务](https://www.enterpriseai.com.cn/#contact)：wuxb@enterpriseai.com.cn。
